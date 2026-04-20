@@ -41,15 +41,6 @@
 
 ---
 
-### 📊 GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/hurtki/github-banners" target="_blank">
-    <img src="https://api.bnrs.dev/banners/ranzgz-dark?a=j8yh98" alt="Banner" />
-  </a>
-</div>
----
-
 ### 🎧 Coding Vibe
 
 Kode yang bagus lahir dari suasana hati yang bagus. Kalau saya sedang *ngoding* atau membuat *prompt*, kemungkinan besar saya sedang mendengarkan lagu ini:
