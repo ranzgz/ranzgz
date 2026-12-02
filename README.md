@@ -45,7 +45,7 @@
 
 Kode yang bagus lahir dari suasana hati yang bagus. Kalau saya sedang *ngoding* atau membuat *prompt*, kemungkinan besar saya sedang mendengarkan lagu ini:
 
-> 💿 **Now Playing:** *Everything You Are*  
+> 💿 **Now Playing:** *Cool Of The Summer*  
 > ─────⚪───────────────────── ◄◄⠀▐▐ ⠀►► 🎚️
 
 <br/>
